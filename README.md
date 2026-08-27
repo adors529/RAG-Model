@@ -4,7 +4,6 @@ A Retrieval-Augmented Generation (RAG) chatbot that answers questions using only
 a small, indexed knowledge base — with source citations for every answer, and
 a built-in refusal when the answer isn't in the documents (to avoid hallucination).
 
-Built for a Junior AI Developer application.
 
 
 
@@ -142,12 +141,3 @@ npm start
 - "What is cosine similarity used for?"
 - "What is the capital of France?" — should correctly say it doesn't have
   enough information, proving the system is grounded and not hallucinating
-
-## Possible improvements (good talking points for an interview)
-
-- Swap in-memory cosine similarity for a real vector database (Chroma, Pinecone) at scale
-- Add streaming responses for a snappier UI
-- Support uploading PDFs/text files instead of hardcoded documents
-- Add a feedback mechanism (👍/👎) to evaluate retrieval quality over time
-- Add re-ranking of retrieved chunks before generation for better relevance
-- Deploy backend + frontend to a cloud host (e.g. AWS EC2, Render, Railway) for a live demo link
