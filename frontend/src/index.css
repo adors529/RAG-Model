@@ -1,0 +1,127 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: #f4f5f7;
+  color: #1a1a1a;
+}
+
+.app {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+header h1 {
+  margin-bottom: 4px;
+}
+
+header p {
+  color: #666;
+  margin-top: 0;
+  margin-bottom: 24px;
+}
+
+.chat {
+  display: flex;
+  flex-direction: column;
+  height: 70vh;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  overflow: hidden;
+}
+
+.messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.empty {
+  color: #999;
+  text-align: center;
+  margin-top: 40px;
+}
+
+.bubble {
+  max-width: 85%;
+  padding: 10px 14px;
+  border-radius: 10px;
+  line-height: 1.4;
+}
+
+.bubble.user {
+  align-self: flex-end;
+  background: #2563eb;
+  color: white;
+}
+
+.bubble.assistant {
+  align-self: flex-start;
+  background: #f0f1f3;
+}
+
+.bubble.error {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.bubble p {
+  margin: 0;
+  white-space: pre-wrap;
+}
+
+.sources {
+  margin-top: 8px;
+  font-size: 0.85em;
+}
+
+.source-item {
+  padding: 6px 0;
+  border-top: 1px solid #ddd;
+}
+
+.source-item p {
+  color: #555;
+  margin-top: 2px;
+}
+
+.score {
+  color: #888;
+  font-weight: normal;
+}
+
+.input-row {
+  display: flex;
+  gap: 8px;
+  padding: 12px;
+  border-top: 1px solid #eee;
+}
+
+.input-row input {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1em;
+}
+
+.input-row button {
+  padding: 10px 20px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.input-row button:disabled {
+  background: #93a9d1;
+  cursor: not-allowed;
+}
