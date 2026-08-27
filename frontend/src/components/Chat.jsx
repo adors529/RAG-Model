@@ -15,7 +15,8 @@ export default function Chat() {
     setLoading(true);
 
     try {
-      const res = await fetch("/api/ask", {
+      const API_URL = import.meta.env.VITE_API_URL || "";
+const res = await fetch(`${API_URL}/api/ask`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ question: q }),
